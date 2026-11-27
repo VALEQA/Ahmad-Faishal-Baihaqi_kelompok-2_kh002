@@ -1,0 +1,22 @@
+{
+  "appTitle": "Direktori Mahasiswa",
+  "userTab": "Pengguna",
+  "adminTab": "Admin",
+  "detailTitle": "Detail Pengguna",
+  "adminDetailTitle": "Detail Admin",
+  "email": "Email",
+  "city": "Kota",
+  "language": "Bahasa",
+  "errorMessage": "Gagal mengambil data",
+  "retry": "Coba lagi",
+  "noData": "Tidak ada data ditemukan",
+  "idLabel": "ID",
+  "nameLabel": "Nama",
+  "department": "Departemen",
+  "deleteAdmin": "Hapus Admin",
+  "deleteConfirm": "Yakin ingin menghapus data admin ini?",
+  "deleteSuccess": "Data admin berhasil dihapus",
+  "deleteFailed": "Gagal menghapus data admin",
+  "cancel": "Batal",
+  "delete": "Hapus"
+}

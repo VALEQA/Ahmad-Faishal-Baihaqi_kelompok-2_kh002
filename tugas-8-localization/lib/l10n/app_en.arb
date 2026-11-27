@@ -1,0 +1,22 @@
+{
+  "appTitle": "Student Directory",
+  "userTab": "Users",
+  "adminTab": "Admins",
+  "detailTitle": "User Details",
+  "adminDetailTitle": "Admin Details",
+  "email": "Email",
+  "city": "City",
+  "language": "Language",
+  "errorMessage": "Failed to retrieve data",
+  "retry": "Try Again",
+  "noData": "No data available",
+  "idLabel": "ID",
+  "nameLabel": "Name",
+  "department": "Department",
+  "deleteAdmin": "Delete Admin",
+  "deleteConfirm": "Are you sure you want to delete this admin data?",
+  "deleteSuccess": "Admin data deleted successfully",
+  "deleteFailed": "Failed to delete admin data",
+  "cancel": "Cancel",
+  "delete": "Delete"
+}
