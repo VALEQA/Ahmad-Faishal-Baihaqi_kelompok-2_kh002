@@ -1,6 +1,6 @@
-# 🪪 Tugas 1 Pemrograman Mobile — Kartu Profil Praktikan (Flutter)
+# 🪪 Tugas 3 — Praktikum Layout Flutter: Profil Interaktif Berbasis NIM
 
-Aplikasi Flutter sederhana yang menampilkan **kartu profil praktikan** (nama, NIM, hobi, skor aktivitas). Tugas 1 mata kuliah Pemrograman Mobile — **Kelompok 2, kelas KH002**.
+Aplikasi Flutter sederhana yang menampilkan **kartu profil praktikan** (nama, NIM, hobi, skor aktivitas). **Tugas 3** mata kuliah Pemrograman Mobile — Kelompok 2, kelas KH002.
 
 Fokus tugas ini adalah **komposisi widget** dan **passing parameter antar widget**: `HomePage` menyusun data, lalu mengirimkannya ke widget `ProfileCard` yang dibuat reusable. Nilai-nilai visual (warna latar, lebar kartu, sudut lengkung, ukuran logo) dihitung otomatis dari digit-digit NIM, sehingga setiap praktikan menghasilkan tampilan yang berbeda.
 
