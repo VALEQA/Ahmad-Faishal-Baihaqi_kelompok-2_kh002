@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "208854525378",
+    "project_id": "pemrogmobile-a3bfc",
+    "storage_bucket": "pemrogmobile-a3bfc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:208854525378:android:c33882dad4f5791661e25b",
+        "android_client_info": {
+          "package_name": "com.example.per4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzTNLw7S0uTW9_EGtCmglFDhcQRZmpHhM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
